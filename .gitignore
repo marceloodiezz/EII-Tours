@@ -1,0 +1,11 @@
+# Eclipse / Java
+/bin/
+/.settings/
+*.class
+
+# macOS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
