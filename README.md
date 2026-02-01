@@ -22,7 +22,7 @@ Ventana que muestra los alojamientos disponibles para hacer la reserva, con una 
 En el catálogo se puede buscar un alojamiento específico por nombre, o filtrar los alojamientos dependiendo del precio o por el tipo de alojamiento .
 
 ### Detalle
-<img width="300" alt="Detalle Parque Temático" src="https://github.com/user-attachments/assets/0da3b8f8-e01c-4337-bc62-784576a21fb0" />
+<img width="300" alt="Detalle Parque Temático" src="https://github.com/user-attachments/assets/fc663460-ee5b-4ab1-b3f9-b1b257ce0df7" />
 <img width="300" alt="Detalle Alojamiento" src="https://github.com/user-attachments/assets/744cf7a2-165c-4ee6-95b3-0918d855bef9" />
 
 Ventana que muestra información más detallada sobre el parque temático o alojamiento escogido, antes de pasar al proceso de reserva.
@@ -78,10 +78,10 @@ El juego consiste en un tablero de 5 casillas, donde solo 1 contiene el premio c
 ---
 
 ## Internacionalización
-La aplicación da soporte al español e inglés, adaptándose al idioma del sistema
+La aplicación da soporte al español e inglés, adaptándose al idioma del sistema.
 
 ---
 
 ## Notas
-Se puede encontrar el ZIP del proyecto ya preparado para importar en Eclipse en la sección **Releases**
+Se puede encontrar el ZIP del proyecto ya preparado para importar en Eclipse en la sección **Releases**.
 - Descarga aquí: https://github.com/marceloodiezz/EII-Tours/releases/latest
